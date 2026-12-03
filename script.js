@@ -1,7 +1,7 @@
 /* TEAM LOBO v11 — GSAP + ScrollTrigger, Cards 3D, Campo dos Alunos e Pílula Inteligente */
 (function () {
   "use strict";
-  var WHATSAPP = "5521982814880";
+  var WHATSAPP = "5521992184601";
   var root = document.documentElement;
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   root.dataset.ready = "1";
